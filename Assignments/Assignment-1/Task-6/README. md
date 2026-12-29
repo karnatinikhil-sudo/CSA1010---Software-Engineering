@@ -1,0 +1,37 @@
+# Task 6: Redesign Under Changed Conditions
+
+**Name:** K. Nikhil
+**Reg No:** 192525307
+**Course:** CSA1010 - Software Engineering
+**Slot:** D
+
+## Project
+Two-team delivery plan for the Omnichannel Order Fulfilment Platform after the changes at the end of Sprint 1.
+
+## Changes
+- Expansion from 1 to 3 regional warehouses
+- A second 7-member team (Team Beta) joins
+- Team Alpha's lead payments engineer is unavailable
+- The launch date stays the same
+
+## Contents
+- Impact diagnosis and revised objectives
+- LeSS backlog for Team Alpha and Team Beta
+- API dependency board
+- 5-event comparative simulation
+- Strategic defense and deferred features
+
+## Results (Sprint 2 simulation)
+- Committed: 22 points, completed: 19 points
+- Mean cycle time: 6.5 days
+- Blocked time: 3 days
+- Spillover: 3 points
+
+## Decision
+The launch date is achievable for two regions, with conditions. The third region's tax, shipping and refund rules are deferred, along with catalogue search, support notes, sales analytics and loyalty.
+
+## Note
+The two-team events and estimates are simulated for this case study.
+
+## File
+`192525307_KNikhil_Task6.docx`
