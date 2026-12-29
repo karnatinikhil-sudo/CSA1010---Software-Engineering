@@ -1,0 +1,27 @@
+# Task 5: Delivery Simulation and Validation
+
+**Name:** K. Nikhil
+**Reg No:** 192525307
+**Course:** CSA1010 - Software Engineering
+**Slot:** D
+
+## Project
+Simulation of Sprint 1 (10 working days) for the Omnichannel Order Fulfilment Platform.
+
+## Sprint 1 Commitment (24 points)
+- A: Order persistence with idempotent retry (5)
+- B: Cart and checkout UI (5)
+- C: Inventory reservation API (8)
+- D: Order-tracking status page (3)
+- E: Support-console order lookup (3)
+
+## Contents
+- Pre-simulation prediction and flow-health indicators
+- 10-event log and end-of-day board state
+- Sprint Burndown, Cycle Time and WIP/Blocked charts
+- Process improvement for Sprint 2
+
+## Results
+- Completed: 21 of 24 points
+- Mean cycle time: 7.75 days
+- Story C: blocked 2 days, waited 1
